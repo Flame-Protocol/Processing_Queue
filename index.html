@@ -1,0 +1,63 @@
+<form name="collins-intake"
+      method="POST"
+      action="https://formspree.io/f/YOUR_FORM_ID">
+
+  <!-- Hidden fields for Formspree -->
+  <input type="hidden" name="form-name" value="collins-intake">
+  <input type="hidden" name="_replyto" value="daniel@thecollinslawoffice.com">
+  <input type="hidden" name="source" value="Collins Framework Intake v1">
+
+  <!-- Institution Identification -->
+  <fieldset>
+    <legend>Institution Identification</legend>
+    <label>Bank Name <input type="text" name="bank_name" required></label>
+    <label>Routing Number <input type="text" name="routing_number" required></label>
+    <label>Contact Name <input type="text" name="contact_name" required></label>
+    <label>Email <input type="email" name="email" required></label>
+    <label>Phone <input type="tel" name="phone"></label>
+  </fieldset>
+
+  <!-- KYC / AML / CIP -->
+  <fieldset>
+    <legend>Compliance Status</legend>
+    <label>KYC:
+      <select name="kyc_status" required>
+        <option value="">Select…</option>
+        <option>Pending</option>
+        <option>Yes</option>
+        <option>No</option>
+      </select>
+    </label>
+    <label>AML:
+      <select name="aml_status" required>
+        <option value="">Select…</option>
+        <option>Pending</option>
+        <option>Yes</option>
+        <option>No</option>
+      </select>
+    </label>
+    <label>CIP:
+      <select name="cip_status" required>
+        <option value="">Select…</option>
+        <option>Pending</option>
+        <option>Yes</option>
+        <option>No</option>
+      </select>
+    </label>
+  </fieldset>
+
+  <!-- Dates -->
+  <fieldset>
+    <legend>Key Dates</legend>
+    <label>Proposal Date <input type="date" name="proposal_date"></label>
+    <label>Executed Date <input type="date" name="executed_date"></label>
+    <label>Tranche Date <input type="date" name="tranche_date"></label>
+  </fieldset>
+
+  <!-- Notes -->
+  <label>Notes <textarea name="notes"></textarea></label>
+
+  <!-- Submit -->
+  <button type="submit">Send Intake</button>
+  <div id="status"></div>
+</form>
